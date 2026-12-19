@@ -32,7 +32,15 @@ My favourite problem is the one where you have a pile of documents and a chatbot
   <img src="https://img.shields.io/badge/Median_latency-2.4_s-1f6feb?style=for-the-badge" alt="Median latency 2.4 seconds" />
 </p>
 
-<!-- TODO demo GIF: record the live demo with ScreenToGif, save it as assets/demo.gif, then delete this comment's markers.
+<!-- DEMO GIF is switched off because assets/demo.gif does not exist yet. To switch it on:
+  1. Record the live demo with ScreenToGif (about 15 seconds, 720 px wide, 10-15 fps, under 10 MB).
+     Ask: "Where is the spare tyre located in an Aventro Sedan?"  -> cited answer.
+     Then ask: "What is the warranty period for an Aventro Sedan?"  -> it should abstain.
+     (Both come from your golden dataset; the second is labelled unanswerable.)
+  2. Save the file as assets/demo.gif in this repo.
+  3. In the block below, delete the line with only the opening comment marker and the line with only the closing one. Keep the img tag.
+-->
+<!--
 <p align="center">
   <img src="assets/demo.gif" width="720" alt="Personal Knowledge OS answering a question with citations, then refusing one the documents can't answer" />
 </p>
@@ -217,6 +225,12 @@ The older repos on my profile (plate detection, time-series forecasting, voice a
 - **LinkedIn:** [linkedin.com/in/yashbhosale789](https://linkedin.com/in/yashbhosale789)
 - **Portfolio:** [yashbhosale789.github.io](https://yashbhosale789.github.io/)
 - **Try the demo:** [Personal Knowledge OS](https://yash-pkb-rag.duckdns.org)
+
+<div align="center">
+  <a href="https://github.com/yashbhosale789">
+    <img src="https://streak-stats.demolab.com?user=yashbhosale789&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  </a>
+</div>
 
 <div align="center">
   <picture>
