@@ -2,92 +2,97 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:70a5fd&height=210&section=header&text=Yash%20Bhosale&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20RAG%20%C2%B7%20Agents%20%C2%B7%20LLM%20Evaluation&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Yash Bhosale: AI Engineer working on RAG, agents and LLM evaluation" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=760&lines=RAG+systems+that+cite+their+sources%2C+or+abstain;Measured%2C+not+claimed%3A+evals+before+opinions;LangGraph+agents+%C2%B7+hybrid+retrieval+%C2%B7+LLM+judges;From+notebook+to+production+on+AWS" alt="RAG systems that cite their sources, or abstain. Measured, not claimed. LangGraph agents, hybrid retrieval, LLM judges. From notebook to production on AWS." />
-</a>
-
 <p>
-  <a href="mailto:bhosaleyash789@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:bhosaleyash789@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/yashbhosale789"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://yash-pkb-rag.duckdns.org"><img src="https://img.shields.io/badge/Live_demo-Personal_Knowledge_OS-1f6feb?style=for-the-badge" alt="Live demo of Personal Knowledge OS" /></a>
+  <a href="https://yashbhosale789.github.io/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge" alt="Portfolio site" /></a>
+  <a href="https://yash-pkb-rag.duckdns.org"><img src="https://img.shields.io/badge/Try_the_live_demo-2ea043?style=for-the-badge" alt="Live demo of Personal Knowledge OS" /></a>
 </p>
 
 </div>
 
-## 🧠 About me
+## 👋 Hi, I'm Yash
 
-I'm an AI Engineer who builds retrieval and agent systems that hold up outside a demo. The question I keep asking is **how do you know it works?**, so I put evaluation in place before I tune anything.
+I'm an AI Engineer based in Bengaluru. I build RAG and agent systems, and I spend a lot of my time on the part most demos skip: checking whether they actually work.
 
-- 🔭 **Working on:** production RAG, LangGraph agents, and tooling that makes LLM systems measurable.
-- 🧭 **How I work:** measure first, change one thing at a time, ship in small pull requests, and pin every known defect with a failing test until it is fixed.
-- 💸 **A constraint I enjoy:** building on free tiers and small machines. A tight budget forces honest engineering about latency, cost and call volume.
-- 🌱 **Exploring:** MCP and tool integrations, multi-agent orchestration, graph-based retrieval.
-- 💬 **Ask me about:** hybrid search and reranking, LLM-as-judge evaluation, agent reliability, running LLM apps in production.
-- 🤝 **Open to:** collaborating on open-source AI tooling.
+My favourite problem is the one where you have a pile of documents and a chatbot that confidently makes things up. I build the version that shows its sources, says "the documents don't say" when they don't, and comes with numbers you can check.
 
-> A convincing demo is where the work starts. I want systems that can be evaluated, debugged and improved.
+## 🧰 What I work on
 
-## 🚀 Featured work
+- **RAG over private documents:** hybrid search, reranking, answers with citations, and a refusal when the evidence isn't there.
+- **Agent workflows:** LangGraph agents with tool use, retries and step limits, tested without needing an API key.
+- **Evals that catch regressions:** question sets, retrieval metrics, LLM judges, and a CI check that fails when quality drops.
+- **Getting it live on a small budget:** Docker, AWS EC2, deploys with health checks and rollback, tracing and metrics.
+
+## 🚀 Things I've built
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Recall@3-0.88-1f6feb?style=for-the-badge" alt="Recall at 3: 0.88" />
+  <img src="https://img.shields.io/badge/MRR-0.83-1f6feb?style=for-the-badge" alt="MRR 0.83" />
+  <img src="https://img.shields.io/badge/Median_latency-2.4_s-1f6feb?style=for-the-badge" alt="Median latency 2.4 seconds" />
+</p>
+
+<!-- TODO demo GIF: record the live demo with ScreenToGif, save it as assets/demo.gif, then delete this comment's markers.
+<p align="center">
+  <img src="assets/demo.gif" width="720" alt="Personal Knowledge OS answering a question with citations, then refusing one the documents can't answer" />
+</p>
+-->
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/yashbhosale789/Personal-Knowledge-RAG">Personal Knowledge OS</a></h3>
-      <p><strong>Production RAG: a cited answer, or an honest "the documents don't say".</strong></p>
-      <p>
-        <a href="https://github.com/yashbhosale789/Personal-Knowledge-RAG/actions/workflows/tests.yml"><img src="https://github.com/yashbhosale789/Personal-Knowledge-RAG/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
-        <a href="https://github.com/yashbhosale789/Personal-Knowledge-RAG"><img src="https://img.shields.io/github/stars/yashbhosale789/Personal-Knowledge-RAG?style=flat&color=70a5fd" alt="GitHub stars" /></a>
-        <a href="https://yash-pkb-rag.duckdns.org"><img src="https://img.shields.io/badge/demo-live-2ea043?style=flat" alt="Live demo" /></a>
-      </p>
+      <p><strong>Ask questions over a library of PDFs. Get a cited answer, or an honest "the documents don't say."</strong> Built solo, production-style.</p>
+      <p><a href="https://github.com/yashbhosale789/Personal-Knowledge-RAG/actions/workflows/tests.yml"><img src="https://github.com/yashbhosale789/Personal-Knowledge-RAG/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a></p>
       <ul>
-        <li>Dense + BM25 retrieval, reciprocal rank fusion, cross-encoder reranking: <strong>Recall@3 0.88, MRR 0.83</strong> on 236 PDFs</li>
-        <li>A sufficiency gate abstains when the evidence is missing; a second model family verifies every citation</li>
-        <li>Redis semantic cache, streamed answers (SSE), React + TypeScript UI</li>
-        <li>Runs on a 2 GiB AWS EC2 instance: deploy on merge with health checks and automatic rollback, Prometheus + Grafana SLOs, Langfuse traces, an LLM-judge regression gate in CI</li>
+        <li>Recall@3 <strong>0.88</strong>, MRR <strong>0.83</strong> on 71 labelled questions over 236 PDFs</li>
+        <li>Refuses when the evidence is thin; a second model checks every citation</li>
+        <li>Runs on a 2 GiB AWS EC2 box, with deploy-on-merge, automatic rollback, Prometheus + Grafana and an eval gate in CI</li>
+        <li>Still imperfect: on my 20-question check it wrongly answered 1 of 2 questions it should have refused, and wrongly refused 3 of 18 it could answer</li>
       </ul>
-      <p><code>FastAPI</code> <code>ChromaDB</code> <code>Redis</code> <code>React</code> <code>Docker</code> <code>AWS</code> <code>GitHub Actions</code></p>
+      <p><code>FastAPI</code> <code>ChromaDB</code> <code>Redis</code> <code>React</code> <code>Docker</code> <code>AWS</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>📏 <a href="https://github.com/yashbhosale789/rag-eval-kit">rag-eval-kit</a></h3>
-      <p><strong>Measure any RAG system through a small adapter.</strong></p>
-      <p>
-        <a href="https://github.com/yashbhosale789/rag-eval-kit/actions/workflows/tests.yml"><img src="https://github.com/yashbhosale789/rag-eval-kit/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
-        <a href="https://github.com/yashbhosale789/rag-eval-kit/tags"><img src="https://img.shields.io/github/v/tag/yashbhosale789/rag-eval-kit?style=flat&color=70a5fd&label=version" alt="Latest version" /></a>
-      </p>
+      <p><strong>A small tool to measure any RAG system.</strong> You write two functions, <code>retrieve()</code> and <code>answer()</code>, and it does the rest.</p>
+      <p><a href="https://github.com/yashbhosale789/rag-eval-kit/actions/workflows/tests.yml"><img src="https://github.com/yashbhosale789/rag-eval-kit/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a></p>
       <ul>
-        <li>Two methods, <code>retrieve()</code> and <code>answer()</code>, are all the kit needs to know about your system</li>
-        <li>Recall@k, success@k and MRR with no LLM calls; an LLM judge for faithfulness, correctness and relevancy, with a calibration check for the judge itself</li>
-        <li><code>compare</code> runs a paired bootstrap CI and a sign test, so you can tell a real gain from noise</li>
+        <li>Retrieval metrics with no LLM calls; an LLM judge for faithfulness, correctness and relevancy, with a check on the judge itself</li>
+        <li><code>compare</code> tells you whether a gain is real or noise (paired bootstrap + sign test)</li>
         <li><code>gate</code> fails CI on a regression; runs resume where they stopped, which suits free-tier quotas</li>
       </ul>
-      <p><code>Python</code> <code>CLI</code> <code>dependency-free core</code> <code>any OpenAI-compatible judge</code></p>
+      <p><code>Python</code> <code>CLI</code> <code>no dependencies in the core</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🖼️ <a href="https://github.com/yashbhosale789/multimodal-rag">multimodal-rag</a></h3>
-      <p><strong>An agentic chatbot that reads charts and follows facts across documents.</strong></p>
+      <p><strong>A chatbot that reads charts and connects facts across documents.</strong></p>
       <ul>
-        <li>A vision model transcribes every chart and diagram, so numbers that only exist as a bar in a chart are answerable</li>
-        <li>Neo4j knowledge graph with one-hop expansion: multi-hop questions went from 0/2 to 2/2 on its answer key</li>
-        <li>LangGraph corrective loop: grade the hits, then rewrite, search the web or answer from model knowledge</li>
-        <li>Prompt-injection guard, PII masking, audit log, Langfuse tracing</li>
+        <li>A vision model describes every chart, so numbers that only exist as a bar become answerable</li>
+        <li>A Neo4j graph links related facts: 13/15 right vector-only vs 14/15 with the graph, on its own small synthetic answer key</li>
+        <li>LangGraph loop that grades what it found, then rewrites the query, searches the web, or falls back</li>
+        <li>Prompt-injection guard, PII masking, audit log</li>
       </ul>
-      <p><code>LangGraph</code> <code>Pinecone</code> <code>Neo4j</code> <code>Gemini</code> <code>FastAPI</code> <code>Streamlit</code> <code>Docker</code></p>
+      <p><code>LangGraph</code> <code>Pinecone</code> <code>Neo4j</code> <code>Gemini</code> <code>Streamlit</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/yashbhosale789/agentic-rag">agentic-rag</a></h3>
-      <p><strong>A LangGraph ReAct agent that writes its own searches.</strong></p>
+      <p><strong>A LangGraph agent that writes its own searches and checks its own results.</strong></p>
       <ul>
-        <li>Built as an explicit state graph: <code>agent → tools → grade → agent</code></li>
-        <li>A grader checks each retrieval and sends the agent back to search again when the chunks miss (corrective RAG)</li>
-        <li>Bounded to 6 steps; graph routing is tested with a stubbed LLM, no API key needed</li>
+        <li>If the retrieved chunks miss, a grader sends the agent back to search again (corrective RAG)</li>
+        <li>Capped at 6 steps; routing is tested with a stubbed LLM, so no API key is needed</li>
       </ul>
       <p><code>LangGraph</code> <code>LangChain</code> <code>Groq</code> <code>ChromaDB</code> <code>BM25</code></p>
-      <p>Part of a ladder of variants: <a href="https://github.com/yashbhosale789/naive-rag">naive-rag</a> → <a href="https://github.com/yashbhosale789/advanced-rag">advanced-rag</a> → agentic-rag → Personal Knowledge OS.</p>
+      <p>Part of a ladder: <a href="https://github.com/yashbhosale789/naive-rag">naive</a> → <a href="https://github.com/yashbhosale789/advanced-rag">advanced</a> → agentic → Personal Knowledge OS, compared in <a href="https://github.com/yashbhosale789/rag-benchmarks">rag-benchmarks</a>.</p>
     </td>
   </tr>
 </table>
+
+## 🔭 What I'm working on now
+
+- **[AI Software Engineer](https://github.com/yashbhosale789/ai-software-engineer):** a GitHub service where a team of specialised agents reviews pull requests and only posts findings that come with evidence and survive a second check. It's early: the product definition and architecture are done, and there's nothing to run yet.
+- **Exploring:** MCP and tool integrations, multi-agent orchestration, graph-based retrieval.
 
 ## 🛠️ Tech stack
 
@@ -187,41 +192,31 @@ I'm an AI Engineer who builds retrieval and agent systems that hold up outside a
 
 </div>
 
+## 🛠️ Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,fastapi,docker,aws,redis,neo4j,pytorch,tensorflow,opencv,githubactions,grafana,prometheus,vite,bash&perline=9" alt="Tech stack icons" />
+</p>
+
 | Area | What I work with |
 | --- | --- |
 | **Retrieval** | Hybrid dense + sparse search, reciprocal rank fusion, cross-encoder reranking, query rewriting, semantic caching, knowledge-graph expansion |
-| **Generation** | Grounded answers with citations, sufficiency gating and abstention, citation verification by a second model, provider fallback chains, streaming |
-| **Agents** | LangGraph state graphs, ReAct, corrective RAG with graders, tool design, MCP |
-| **Evaluation** | Golden datasets, recall@k and MRR, calibrated LLM judges, paired bootstrap confidence intervals, sign tests, regression gates in CI |
+| **Generation** | Grounded answers with citations, refusing when evidence is missing, citation checking by a second model, provider fallbacks, streaming |
+| **Agents** | LangGraph state graphs, ReAct, corrective RAG with graders, tool design |
+| **Evaluation** | Labelled question sets, recall@k and MRR, calibrated LLM judges, bootstrap confidence intervals, sign tests, regression gates in CI |
 | **Safety** | Prompt-injection scanning, PII masking, audit logs, rate limiting |
+| **Built with** | Python, TypeScript, FastAPI, React, ChromaDB, Pinecone, Neo4j, Redis, Docker, AWS EC2, GitHub Actions, Langfuse, Prometheus, Grafana |
+| **Also used** | **Models and APIs:** OpenAI, OpenRouter, Tavily, Hugging Face (Transformers, Sentence Transformers, BGE embeddings), RAGAS · **ML:** PyTorch, TensorFlow, scikit-learn, XGBoost, Prophet, statsmodels, NumPy, Pandas, OpenCV · **Web and tests:** JavaScript, Vite, Vitest, Playwright, Pytest, SQLAlchemy · **Delivery and security:** Bash, Caddy, Trivy, pip-audit, Bandit |
 | **Operations** | Deploy on merge with health checks and rollback, SLOs with burn-rate alerts, request tracing, container image scanning |
 
-## 📈 GitHub activity
+The older repos on my profile (plate detection, time-series forecasting, voice assistants) are earlier experiments from before I focused on LLM systems. They're there if you're curious, but the projects above are the ones that represent me today.
 
-<div align="center">
-  <a href="https://github.com/yashbhosale789">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashbhosale789&theme=tokyonight" alt="Contribution summary" />
-  </a>
-</div>
+## 📫 Get in touch
 
-<div align="center">
-  <a href="https://github.com/yashbhosale789">
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yashbhosale789&theme=tokyonight" alt="GitHub statistics" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yashbhosale789&theme=tokyonight" alt="Repositories per language" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/yashbhosale789">
-    <img src="https://streak-stats.demolab.com?user=yashbhosale789&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/yashbhosale789?tab=achievements">
-    <img src="https://trophy.ryglcloud.net/?username=yashbhosale789&theme=tokyonight&no-frame=true&no-bg=true&rank=SSS,SS,S,AAA,AA,A&column=-1" alt="GitHub trophies" />
-  </a>
-</div>
+- **Email:** [bhosaleyash789@gmail.com](mailto:bhosaleyash789@gmail.com), the fastest way to reach me
+- **LinkedIn:** [linkedin.com/in/yashbhosale789](https://linkedin.com/in/yashbhosale789)
+- **Portfolio:** [yashbhosale789.github.io](https://yashbhosale789.github.io/)
+- **Try the demo:** [Personal Knowledge OS](https://yash-pkb-rag.duckdns.org)
 
 <div align="center">
   <picture>
@@ -234,7 +229,5 @@ I'm an AI Engineer who builds retrieval and agent systems that hold up outside a
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="" />
-
-<img src="https://komarev.com/ghpvc/?username=yashbhosale789&style=flat&color=70a5fd&label=profile+views" alt="Profile views" />
 
 </div>
