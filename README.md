@@ -13,7 +13,7 @@
 
 ## 👋 Hi, I'm Yash
 
-I'm an AI Engineer based in Bengaluru. I build RAG and agent systems, and I spend a lot of my time on the part most demos skip: checking whether they actually work.
+I'm an AI Engineer based in Bengaluru. I build chatbots and agents that answer from your own documents and show their sources. Then I test them properly, with question sets, metrics and checks that flag it when quality drops.
 
 My favourite problem is the one where you have a pile of documents and a chatbot that confidently makes things up. I build the version that shows its sources, says "the documents don't say" when they don't, and comes with numbers you can check.
 
